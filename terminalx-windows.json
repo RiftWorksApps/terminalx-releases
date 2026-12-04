@@ -1,7 +1,7 @@
 {
     "schema":  1,
-    "version":  "0.4.3",
-    "released_at":  "2026-11-06T09:40:15Z",
+    "version":  "0.4.4",
+    "released_at":  "2026-12-04T13:38:28Z",
     "download_url":  "https://github.com/RiftWorksApps/terminalx-releases/releases/latest/download/TerminalXSetup.exe",
     "title":  "TerminalX for Windows",
     "description":  "The Rift Works console for network engineers: serial, telnet and SSH in one window, with an AI Helper reading the console beside you, an IP scanner and a TFTP server as tabs.",
@@ -9,12 +9,12 @@
                     {
                         "key":  "version",
                         "label":  "Version",
-                        "value":  "0.4.3"
+                        "value":  "0.4.4"
                     },
                     {
                         "key":  "released",
                         "label":  "Released",
-                        "value":  "6 November 2026"
+                        "value":  "4 December 2026"
                     },
                     {
                         "key":  "file",
@@ -24,7 +24,7 @@
                     {
                         "key":  "size",
                         "label":  "Size",
-                        "value":  "23.6 MB"
+                        "value":  "23.7 MB"
                     },
                     {
                         "key":  "works_on",
@@ -63,9 +63,12 @@
                     }
                 ],
     "whats_new":  {
-                      "heading":  "What's new in 0.4.3",
+                      "heading":  "What's new in 0.4.4",
                       "items":  [
-                                    "Old devices connect, for real. The reconnect with older SSH algorithms that 0.4.2 tried now actually stays connected instead of dropping the tab at once."
+                                    "Selecting past the edge scrolls. Hold the left button and drag above or below the terminal and the view scrolls on its own, faster the further you go, so a selection can reach into the scrollback and back to the live screen.",
+                                    "Copying a selection no longer crashes. A selection that began on a wrapped line, or that outlived a cleared scrollback, could crash TerminalX when copied; it now copies the text or nothing.",
+                                    "Frame Studio takes a picture when you press a key. A new Hotkey mode (default F9, any key you pick) saves one frame each time you press it, even while another program has focus, so a fast scroll never loses a frame; every press is kept and Stop zips as before.",
+                                    "Memora works with Local AI. The Helper on your own server now has its Memora memory: TerminalX searches it before every answer and hands the Helper what it finds about the device, the Helper can save and update memories itself, and the memory is saved when you close TerminalX. The status bar shows the normal Memora state."
                                 ]
                   },
     "install":  {
@@ -82,7 +85,7 @@
                                  {
                                      "key":  "file_sha256",
                                      "label":  "File checksum (SHA-256)",
-                                     "value":  "0ad214ce97622c519491e9000073857385e7ac810488145033f7958a19660a56"
+                                     "value":  "f1e3984fb0cd78bd096d5a49d77b17d5e4808d48b6ba542365c23303c34726c0"
                                  }
                              ],
                    "note":  "The file checksum changes with every release. In PowerShell: Get-FileHash TerminalXSetup.exe -Algorithm SHA256."
