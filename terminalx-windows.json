@@ -1,7 +1,7 @@
 {
     "schema":  1,
-    "version":  "0.4.4",
-    "released_at":  "2026-12-04T13:38:28Z",
+    "version":  "0.4.5",
+    "released_at":  "2026-12-07T06:56:03Z",
     "download_url":  "https://github.com/RiftWorksApps/terminalx-releases/releases/latest/download/TerminalXSetup.exe",
     "title":  "TerminalX for Windows",
     "description":  "The Rift Works console for network engineers: serial, telnet and SSH in one window, with an AI Helper reading the console beside you, an IP scanner and a TFTP server as tabs.",
@@ -9,12 +9,12 @@
                     {
                         "key":  "version",
                         "label":  "Version",
-                        "value":  "0.4.4"
+                        "value":  "0.4.5"
                     },
                     {
                         "key":  "released",
                         "label":  "Released",
-                        "value":  "4 December 2026"
+                        "value":  "7 December 2026"
                     },
                     {
                         "key":  "file",
@@ -63,12 +63,9 @@
                     }
                 ],
     "whats_new":  {
-                      "heading":  "What's new in 0.4.4",
+                      "heading":  "What's new in 0.4.5",
                       "items":  [
-                                    "Selecting past the edge scrolls. Hold the left button and drag above or below the terminal and the view scrolls on its own, faster the further you go, so a selection can reach into the scrollback and back to the live screen.",
-                                    "Copying a selection no longer crashes. A selection that began on a wrapped line, or that outlived a cleared scrollback, could crash TerminalX when copied; it now copies the text or nothing.",
-                                    "Frame Studio takes a picture when you press a key. A new Hotkey mode (default F9, any key you pick) saves one frame each time you press it, even while another program has focus, so a fast scroll never loses a frame; every press is kept and Stop zips as before.",
-                                    "Memora works with Local AI. The Helper on your own server now has its Memora memory: TerminalX searches it before every answer and hands the Helper what it finds about the device, the Helper can save and update memories itself, and the memory is saved when you close TerminalX. The status bar shows the normal Memora state."
+                                    "Frame Studio shows only what applies. In Hotkey mode the interval, skip and sensitivity settings are hidden; in Automatic mode the key field is hidden."
                                 ]
                   },
     "install":  {
@@ -85,7 +82,7 @@
                                  {
                                      "key":  "file_sha256",
                                      "label":  "File checksum (SHA-256)",
-                                     "value":  "f1e3984fb0cd78bd096d5a49d77b17d5e4808d48b6ba542365c23303c34726c0"
+                                     "value":  "25264d99353ba630d44157036748634218eb36ec77db3b1665b5c3a65d365ee0"
                                  }
                              ],
                    "note":  "The file checksum changes with every release. In PowerShell: Get-FileHash TerminalXSetup.exe -Algorithm SHA256."
