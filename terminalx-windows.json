@@ -1,7 +1,7 @@
 {
     "schema":  1,
-    "version":  "0.4.6",
-    "released_at":  "2026-12-08T07:27:58Z",
+    "version":  "0.4.7",
+    "released_at":  "2026-12-08T08:00:41Z",
     "download_url":  "https://github.com/RiftWorksApps/terminalx-releases/releases/latest/download/TerminalXSetup.exe",
     "title":  "TerminalX for Windows",
     "description":  "The Rift Works console for network engineers: serial, telnet and SSH in one window, with an AI Helper reading the console beside you, an IP scanner and a TFTP server as tabs.",
@@ -9,7 +9,7 @@
                     {
                         "key":  "version",
                         "label":  "Version",
-                        "value":  "0.4.6"
+                        "value":  "0.4.7"
                     },
                     {
                         "key":  "released",
@@ -63,9 +63,9 @@
                     }
                 ],
     "whats_new":  {
-                      "heading":  "What's new in 0.4.6",
+                      "heading":  "What's new in 0.4.7",
                       "items":  [
-                                    "Name your screenshots. Frame Studio has a Name starts with field, on the page and on the recording pill, so pictures come out as insidetooutside_001, _002 ... Change it any time, even while recording."
+                                    "The name field on the recording pill is easier to see. It has a Name: label, a wider box and a highlighted border, and clicking it lets you type while recording."
                                 ]
                   },
     "install":  {
@@ -82,7 +82,7 @@
                                  {
                                      "key":  "file_sha256",
                                      "label":  "File checksum (SHA-256)",
-                                     "value":  "7844349ffcf6eca8eb20dd904b240b63693d72722eacfd806a5879f36aeaa43a"
+                                     "value":  "879eb9d45d9b7947f775ca4af89d0d4daf79f275bead0ba74b1df062f3e02620"
                                  }
                              ],
                    "note":  "The file checksum changes with every release. In PowerShell: Get-FileHash TerminalXSetup.exe -Algorithm SHA256."
